@@ -1,0 +1,218 @@
+{
+ "owner": "Mark Levesque",
+ "philosophy": [
+  {
+   "ic": "🔍",
+   "t": "Be curious and learn the account.",
+   "d": ""
+  },
+  {
+   "ic": "🎯",
+   "t": "Only book when there's real pain.",
+   "d": ""
+  },
+  {
+   "ic": "🤝",
+   "t": "Just be human.",
+   "d": ""
+  }
+ ],
+ "coldCalls": [
+  {
+   "id": "ac-barstool",
+   "company": "Barstool Sports",
+   "prospect": "CTO",
+   "when": "May 2024",
+   "len": "2:48",
+   "audio": "audio/barstool.mp3",
+   "desc": "Mark catches Barstool's CTO the morning he lands in Dublin off a red-eye. Instead of being brushed off with 'call me in two weeks', Mark gets a 15-minute meeting on the books and a promise to bring in the head of ecommerce product.",
+   "opener": "Permission-based and easy-going: 'Is this a bad time? I know it's Friday.' No pitch until the CTO had said what he needed.",
+   "discovery": "Mark had done his homework: he named the search tool Barstool runs today and tied the call to one outcome, more revenue from the site. That one line got the CTO to say he isn't a fan of the current vendor, which is the pain.",
+   "human": "Mark asks where he is, and they talk about whether Guinness tastes better in Dublin. Thirty seconds of real conversation turned 'call me later' into 'send me an invite'.",
+   "close": "Mark offers a short invite with no pressure ('if you're ten deep, I don't want to add to it'), does the Dublin-to-Eastern time math himself, and locks in 4:30 ET on the 1st. He backs it up with retailers like Sephora, Bonobos and Under Armour that run on Constructor.",
+   "result": "✅ 15-min intro booked, ecommerce product director to join",
+   "moments": [
+    {
+     "t": 3,
+     "l": "Permission-based opener"
+    },
+    {
+     "t": 11,
+     "l": "Objection: out of the country, call me later"
+    },
+    {
+     "t": 25,
+     "l": "Names their current search tool and the revenue angle"
+    },
+    {
+     "t": 49,
+     "l": "Rapport: Dublin and Guinness"
+    },
+    {
+     "t": 85,
+     "l": "Does the time-zone math and offers the invite"
+    },
+    {
+     "t": 131,
+     "l": "Social proof and confirms 4:30 ET"
+    }
+   ],
+   "objections": [
+    {
+     "o": "I'm out of the country, call me back next week",
+     "h": "Agreed to call back on the 1st, but used the moment to drop one reason to talk (more revenue than the current tool). The CTO then asked for an invite himself."
+    }
+   ]
+  },
+  {
+   "id": "ac-fwwebb",
+   "company": "F.W. Webb",
+   "prospect": "Ecommerce team",
+   "when": "2024",
+   "len": "2:51",
+   "audio": "audio/fwwebb.mp3",
+   "desc": "A referral call. Mark opens with the name of a colleague who pointed him over, hears that the team is happy with their current search tool, doesn't argue, and still books a meeting for the following Thursday.",
+   "opener": "Leads with the referral: he'd spoken with a colleague who said the team was open to looking at solutions and suggested Mark reach out. That earns the next 20 seconds straight away.",
+   "discovery": "One open question: 'Are you evaluating anything right now, or just always tech-forward?' Later he confirms they're still on Hawksearch, which is useful context for the account whether or not the meeting happens.",
+   "human": "When the prospect says they're out of the office, Mark asks where they went. New Hampshire turns out to be common ground, and they chat about the small downtown shops. It's the most relaxed part of the call.",
+   "close": "Asks which day is usually slow for them (Thursday, wide open), offers to send a calendar confirmation, and asks if he can text a reminder to their cell.",
+   "result": "✅ Meeting booked for Thursday",
+   "moments": [
+    {
+     "t": 9,
+     "l": "Referral opener"
+    },
+    {
+     "t": 25,
+     "l": "Open question: evaluating anything?"
+    },
+    {
+     "t": 38,
+     "l": "Objection: happy with current tool"
+    },
+    {
+     "t": 63,
+     "l": "Asks for their slowest day"
+    },
+    {
+     "t": 76,
+     "l": "Rapport: vacation and New Hampshire"
+    },
+    {
+     "t": 129,
+     "l": "Confirms they're on Hawksearch"
+    },
+    {
+     "t": 140,
+     "l": "Locks Thursday and offers a text reminder"
+    }
+   ],
+   "objections": [
+    {
+     "o": "We use a tool we're pretty satisfied with",
+     "h": "Didn't push back or bash the competitor. He took 'we're always open to hearing things' at face value and moved straight to finding a time."
+    },
+    {
+     "o": "I'm out of the office this week",
+     "h": "Booked into next week instead, on their lightest day, and made it easy to say yes."
+    }
+   ]
+  },
+  {
+   "id": "ac-uline",
+   "company": "Uline",
+   "prospect": "Ecommerce leader",
+   "when": "Summer 2024",
+   "len": "4:01",
+   "audio": "audio/uline.mp3",
+   "desc": "The toughest of the three. Uline builds search in-house, has no plan to replace it, and the prospect is travelling every week until mid-July. Mark listens, learns what would change their minds, and books a low-pressure hold in August.",
+   "opener": "Name-drops the people he'd already spoken with at Uline, then asks a curious question instead of pitching: what are you working on, and do you have any initiatives right now?",
+   "discovery": "This is where the call is won. By not pushing, Mark gets the prospect to say what would make them buy: personalization is something they wouldn't build themselves, and they may look again early next year. They had also looked at Constructor a few years ago. That's great context for the account.",
+   "human": "No pressure all the way through: 'not super high pressure, just wanted to connect.' He makes it clear the prospect can move it if anything changes.",
+   "close": "Reframes the meeting as staying connected and spotting pain points early. He asks when the travel clears, gets the week of August 12 (a Monday works), sends a tentative hold, and double-checks the email address.",
+   "result": "✅ Tentative hold booked for August",
+   "moments": [
+    {
+     "t": 1,
+     "l": "Opener: who he's already talked to"
+    },
+    {
+     "t": 28,
+     "l": "Curious question about initiatives"
+    },
+    {
+     "t": 60,
+     "l": "Objection: no plan to replace in-house"
+    },
+    {
+     "t": 68,
+     "l": "Prospect volunteers: personalization they'd buy"
+    },
+    {
+     "t": 110,
+     "l": "Reframe: stay connected, find pain early"
+    },
+    {
+     "t": 133,
+     "l": "Objection: travelling until mid-July"
+    },
+    {
+     "t": 145,
+     "l": "Tentative August hold"
+    },
+    {
+     "t": 215,
+     "l": "No-pressure wrap-up"
+    }
+   ],
+   "objections": [
+    {
+     "o": "We build our own search and aren't looking to replace it",
+     "h": "Didn't argue with the build decision. Kept listening until the prospect named where they'd buy instead (personalization) and when (early next year)."
+    },
+    {
+     "o": "My travel schedule is ugly until mid-July",
+     "h": "Asked when it clears and put a tentative hold on the calendar for August, with an easy out if things change."
+    }
+   ]
+  }
+ ],
+ "playbook": [
+  {
+   "ic": "🙅",
+   "o": "\"We're happy with what we have.\"",
+   "h": "Don't fight it or knock the competitor. Confirm what they use (good context for the account), then offer a quick look as a way to compare.",
+   "calls": [
+    "ac-fwwebb"
+   ]
+  },
+  {
+   "ic": "🏗️",
+   "o": "\"We build it in-house.\"",
+   "h": "Get curious, not defensive. Ask what they'd never build themselves. Let them tell you where the opening is, and when.",
+   "calls": [
+    "ac-uline"
+   ]
+  },
+  {
+   "ic": "✈️",
+   "o": "\"I'm travelling / out of office. Call me later.\"",
+   "h": "Agree, then use five seconds to give one reason to talk, and ask a human question about the trip. Book into the week they're back, on their slowest day.",
+   "calls": [
+    "ac-barstool",
+    "ac-fwwebb",
+    "ac-uline"
+   ]
+  },
+  {
+   "ic": "⏳",
+   "o": "\"No initiative this year.\"",
+   "h": "Reframe the meeting: stay connected and spot pain early, not a sales pitch. Offer a tentative hold with an easy out.",
+   "calls": [
+    "ac-uline"
+   ]
+  }
+ ],
+ "pending": 4,
+ "note": "Breakdowns are written from transcripts of each call. More calls coming soon."
+}

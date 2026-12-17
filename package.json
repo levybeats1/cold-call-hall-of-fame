@@ -1,0 +1,8 @@
+{
+  "name": "cold-call-hall-of-fame",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}
